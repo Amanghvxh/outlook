@@ -1,0 +1,2 @@
+Part 1 of WSU emails created
+EOF < /dev/null

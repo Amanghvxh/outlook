@@ -1,0 +1,14 @@
+<svg width="706" height="1667" viewBox="0 0 706 1667" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="178.5" y="273.5" width="343" height="777" rx="171.5" fill="#FF0000" stroke="black"/>
+<rect x="242.5" y="0.5" width="215" height="228" rx="107.5" fill="#FF0000" stroke="black"/>
+<rect x="66.3527" y="350.548" width="112" height="657" rx="56" transform="rotate(5.7484 66.3527 350.548)" fill="#FF0000" stroke="black"/>
+<rect x="522.551" y="362.588" width="112" height="657" rx="56" transform="rotate(-6.1699 522.551 362.588)" fill="#FF0000" stroke="black"/>
+<rect x="143.5" y="1008.6" width="112" height="657" rx="56" transform="rotate(-0.0509203 143.5 1008.6)" fill="#FF0000" stroke="black"/>
+<rect x="449.5" y="1008.6" width="112" height="657" rx="56" transform="rotate(-0.0509203 449.5 1008.6)" fill="#FF0000" stroke="black"/>
+<path d="M456.5 94.5C456.5 69.7023 441.254 45.9202 422.125 28.3855C402.996 10.8509 377.052 1 350 1C322.948 0.999998 297.004 10.8509 277.875 28.3855C258.746 45.9202 244 69.7023 244 94.5L350 65.5L456.5 94.5Z" fill="black"/>
+<ellipse cx="288" cy="117" rx="21" ry="22" fill="white"/>
+<ellipse cx="396" cy="120" rx="21" ry="22" fill="white"/>
+<ellipse cx="287.5" cy="117" rx="9.5" ry="10" fill="black"/>
+<ellipse cx="395.5" cy="120" rx="9.5" ry="10" fill="black"/>
+<path d="M312.818 137.368L349.367 117.468L347.95 159.674L312.818 137.368Z" fill="white"/>
+</svg>
